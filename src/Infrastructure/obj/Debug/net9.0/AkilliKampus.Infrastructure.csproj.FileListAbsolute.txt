@@ -1,0 +1,17 @@
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/bin/Debug/net9.0/AkilliKampus.Infrastructure.deps.json
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/bin/Debug/net9.0/AkilliKampus.Infrastructure.dll
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/bin/Debug/net9.0/AkilliKampus.Infrastructure.pdb
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/bin/Debug/net9.0/AkilliKampus.Application.dll
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/bin/Debug/net9.0/AkilliKampus.Domain.dll
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/bin/Debug/net9.0/AkilliKampus.Domain.pdb
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/bin/Debug/net9.0/AkilliKampus.Application.pdb
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/obj/Debug/net9.0/AkilliKampus.Infrastructure.csproj.AssemblyReference.cache
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/obj/Debug/net9.0/AkilliKampus.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/obj/Debug/net9.0/AkilliKampus.Infrastructure.AssemblyInfoInputs.cache
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/obj/Debug/net9.0/AkilliKampus.Infrastructure.AssemblyInfo.cs
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/obj/Debug/net9.0/AkilliKampus.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/obj/Debug/net9.0/AkilliKa.A73CB73C.Up2Date
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/obj/Debug/net9.0/AkilliKampus.Infrastructure.dll
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/obj/Debug/net9.0/refint/AkilliKampus.Infrastructure.dll
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/obj/Debug/net9.0/AkilliKampus.Infrastructure.pdb
+/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/obj/Debug/net9.0/ref/AkilliKampus.Infrastructure.dll

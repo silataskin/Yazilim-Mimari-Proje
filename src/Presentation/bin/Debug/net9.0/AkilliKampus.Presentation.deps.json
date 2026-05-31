@@ -1,0 +1,73 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "AkilliKampus.Presentation/1.0.0": {
+        "dependencies": {
+          "AkilliKampus.Application": "1.0.0",
+          "AkilliKampus.Infrastructure": "1.0.0"
+        },
+        "runtime": {
+          "AkilliKampus.Presentation.dll": {}
+        }
+      },
+      "AkilliKampus.Application/1.0.0": {
+        "dependencies": {
+          "AkilliKampus.Domain": "1.0.0"
+        },
+        "runtime": {
+          "AkilliKampus.Application.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "AkilliKampus.Domain/1.0.0": {
+        "runtime": {
+          "AkilliKampus.Domain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "AkilliKampus.Infrastructure/1.0.0": {
+        "dependencies": {
+          "AkilliKampus.Application": "1.0.0",
+          "AkilliKampus.Domain": "1.0.0"
+        },
+        "runtime": {
+          "AkilliKampus.Infrastructure.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AkilliKampus.Presentation/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AkilliKampus.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AkilliKampus.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AkilliKampus.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

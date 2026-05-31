@@ -1,0 +1,262 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/silataskin/Desktop/YazılımMimariProje/src/Presentation/AkilliKampus.Presentation.csproj": {}
+  },
+  "projects": {
+    "/Users/silataskin/Desktop/YazılımMimariProje/src/Application/AkilliKampus.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/silataskin/Desktop/YazılımMimariProje/src/Application/AkilliKampus.Application.csproj",
+        "projectName": "AkilliKampus.Application",
+        "projectPath": "/Users/silataskin/Desktop/YazılımMimariProje/src/Application/AkilliKampus.Application.csproj",
+        "packagesPath": "/Users/silataskin/.nuget/packages/",
+        "outputPath": "/Users/silataskin/Desktop/YazılımMimariProje/src/Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/silataskin/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/AkilliKampus.Domain.csproj": {
+                "projectPath": "/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/AkilliKampus.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/AkilliKampus.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/AkilliKampus.Domain.csproj",
+        "projectName": "AkilliKampus.Domain",
+        "projectPath": "/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/AkilliKampus.Domain.csproj",
+        "packagesPath": "/Users/silataskin/.nuget/packages/",
+        "outputPath": "/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/silataskin/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/AkilliKampus.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/AkilliKampus.Infrastructure.csproj",
+        "projectName": "AkilliKampus.Infrastructure",
+        "projectPath": "/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/AkilliKampus.Infrastructure.csproj",
+        "packagesPath": "/Users/silataskin/.nuget/packages/",
+        "outputPath": "/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/silataskin/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/silataskin/Desktop/YazılımMimariProje/src/Application/AkilliKampus.Application.csproj": {
+                "projectPath": "/Users/silataskin/Desktop/YazılımMimariProje/src/Application/AkilliKampus.Application.csproj"
+              },
+              "/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/AkilliKampus.Domain.csproj": {
+                "projectPath": "/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/AkilliKampus.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/silataskin/Desktop/YazılımMimariProje/src/Presentation/AkilliKampus.Presentation.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/silataskin/Desktop/YazılımMimariProje/src/Presentation/AkilliKampus.Presentation.csproj",
+        "projectName": "AkilliKampus.Presentation",
+        "projectPath": "/Users/silataskin/Desktop/YazılımMimariProje/src/Presentation/AkilliKampus.Presentation.csproj",
+        "packagesPath": "/Users/silataskin/.nuget/packages/",
+        "outputPath": "/Users/silataskin/Desktop/YazılımMimariProje/src/Presentation/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/silataskin/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/silataskin/Desktop/YazılımMimariProje/src/Application/AkilliKampus.Application.csproj": {
+                "projectPath": "/Users/silataskin/Desktop/YazılımMimariProje/src/Application/AkilliKampus.Application.csproj"
+              },
+              "/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/AkilliKampus.Infrastructure.csproj": {
+                "projectPath": "/Users/silataskin/Desktop/YazılımMimariProje/src/Infrastructure/AkilliKampus.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

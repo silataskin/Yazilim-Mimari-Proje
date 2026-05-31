@@ -1,0 +1,15 @@
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/bin/Debug/net9.0/AkilliKampus.Application.deps.json
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/bin/Debug/net9.0/AkilliKampus.Application.dll
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/bin/Debug/net9.0/AkilliKampus.Application.pdb
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/bin/Debug/net9.0/AkilliKampus.Domain.dll
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/bin/Debug/net9.0/AkilliKampus.Domain.pdb
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/obj/Debug/net9.0/AkilliKampus.Application.csproj.AssemblyReference.cache
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/obj/Debug/net9.0/AkilliKampus.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/obj/Debug/net9.0/AkilliKampus.Application.AssemblyInfoInputs.cache
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/obj/Debug/net9.0/AkilliKampus.Application.AssemblyInfo.cs
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/obj/Debug/net9.0/AkilliKampus.Application.csproj.CoreCompileInputs.cache
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/obj/Debug/net9.0/AkilliKa.D0A7F279.Up2Date
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/obj/Debug/net9.0/AkilliKampus.Application.dll
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/obj/Debug/net9.0/refint/AkilliKampus.Application.dll
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/obj/Debug/net9.0/AkilliKampus.Application.pdb
+/Users/silataskin/Desktop/YazılımMimariProje/src/Application/obj/Debug/net9.0/ref/AkilliKampus.Application.dll

@@ -1,0 +1,11 @@
+/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/bin/Debug/net9.0/AkilliKampus.Domain.deps.json
+/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/bin/Debug/net9.0/AkilliKampus.Domain.dll
+/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/bin/Debug/net9.0/AkilliKampus.Domain.pdb
+/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/obj/Debug/net9.0/AkilliKampus.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/obj/Debug/net9.0/AkilliKampus.Domain.AssemblyInfoInputs.cache
+/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/obj/Debug/net9.0/AkilliKampus.Domain.AssemblyInfo.cs
+/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/obj/Debug/net9.0/AkilliKampus.Domain.csproj.CoreCompileInputs.cache
+/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/obj/Debug/net9.0/AkilliKampus.Domain.dll
+/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/obj/Debug/net9.0/refint/AkilliKampus.Domain.dll
+/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/obj/Debug/net9.0/AkilliKampus.Domain.pdb
+/Users/silataskin/Desktop/YazılımMimariProje/src/Domain/obj/Debug/net9.0/ref/AkilliKampus.Domain.dll
